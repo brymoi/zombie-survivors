@@ -1,0 +1,17 @@
+# Build output (recreated by `make`)
+build/
+*.o
+*.d
+
+# Local high scores (each player has their own); keep the folder itself
+data/*
+!data/.gitkeep
+
+# doccuments
+docs/
+
+# Editor and OS files
+*.swp
+*~
+.DS_Store
+.vscode/ipch/
